@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+</head>
+
+<link rel="stylesheet" href="style.css">
+
+
+<body>
+
+    <div class="container">
+
+        <div class="formulario">
+            <h2>Formulário de inscrição</h2>
+
+            <p>
+                Preencha os dados abaixo para fazer sua
+                inscrição no Programa Trilhas.
+            </p>
+
+            <h3>Informações do participante</h3>
+
+            <form>
+                <label>Nome completo</label>
+                <input type="text" name="nome">
+
+                <label>Data de nascimento</label>
+                <input type="date" name="nascimento">
+
+                <label>CPF</label>
+                <input type="text" name="cpf">
+
+                <label>Sexo</label>
+                <select name="sexo">
+                    <option>Selecione</option>
+                    <option>Feminino</option>
+                    <option>Masculino</option>
+                    <option>Outro</option>
+                </select>
+
+                <label>E-mail</label>
+                <input type="email" name="email">
+
+                <label>Telefone</label>
+                <input type="tel" name="telefone">
+
+                <div class="termos">
+                    <input type="checkbox" name="termos">
+                    <span>
+                        Declaro que li e concordo com os Termos
+                        e Condições e com a Política de Privacidade.
+                    </span>
+                </div>
+
+                <div class="botoes">
+                    <button type="reset" class="cancelar">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="inscrever">
+                        Fazer inscrição
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="painel">
+            <img src="imagem.png"
+                 alt="Ilustração do estudante"
+                 class="ilustracao">
+
+            <br>
+
+            <img src="logo.jpeg"
+                 alt="Logo Trilhas"
+                 class="logo">
+        </div>
+
+    </div>
+
+</body>
+</html>
