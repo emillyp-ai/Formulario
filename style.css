@@ -1,5 +1,5 @@
 
-        body {
+          body {
             font-family: Arial, sans-serif;
             background-color: #202020;
             margin: 0;
@@ -23,7 +23,7 @@
         .painel {
             width: 48%;
             height: 650px;
-            background-color: #245cd3;
+            background-color: #2135A6;
             text-align: center;
             box-sizing: border-box;
             padding: 35px;
@@ -94,7 +94,7 @@
 
         .ilustracao {
             width: 100%;
-            max-width: 500px;
+            max-width: px;
             margin-top: 75px;
         }
 
